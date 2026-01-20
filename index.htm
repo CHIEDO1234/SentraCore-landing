@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentracore | The Universal Bridge to AI-Ready Infrastructure</title>
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Particles.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <style>
+        #particles-js { position: absolute; width: 100%; height: 100%; top: 0; left: 0; z-index: -1; }
+        .gradient-text { background: linear-gradient(90deg, #00ffea, #ff00c8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .glow-button { background: linear-gradient(90deg, #00ffea, #ff00c8); transition: all 0.3s; }
+        .glow-button:hover { box-shadow: 0 0 30px rgba(0, 255, 234, 0.8); transform: scale(1.05); }
+        .terminal { background: #1e1e1e; border-radius: 12px; padding: 20px; font-family: 'Courier New', monospace; color: #00ffea; }
+        .typing { overflow: hidden; border-right: 0.15em solid #00ffea; white-space: nowrap; animation: typing 4s steps(60, end) infinite, blink 0.75s step-end infinite; }
+        @keyframes typing { from { width: 0 } to { width: 100% } }
+        @keyframes blink { from, to { border-color: transparent } 50% { border-color: #00ffea; } }
+    </style>
+</head>
+<body class="h-full bg-gray-900 text-gray-100 overflow-x-hidden relative">
+    <!-- Animated Background -->
+    <div id="particles-js"></div>
+
+    <div class="relative z-10 min-h-screen flex flex-col">
+        <!-- Hero Section -->
+        <header class="flex-1 flex flex-col items-center justify-center text-center px-6 py-20">
+            <h1 class="text-5xl md:text-7xl font-bold gradient-text mb-6 animate-pulse">Sentracore</h1>
+            <p class="text-xl md:text-3xl max-w-4xl mb-8">The AI-powered universal bridge: Modernize legacy systems into secure, compliant, AI-ready infrastructure—in minutes.</p>
+            <p class="text-lg md:text-2xl max-w-3xl mb-12">From COBOL mainframes to AI-generated code. Built for finance, healthcare, energy, and the future of orbital tech.</p>
+            <p class="text-md italic">By Mpunga, an 18-year-old founder from Benin.</p>
+        </header>
+
+        <!-- Enhanced Signup Section -->
+        <section class="py-20 px-6 text-center bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="text-4xl md:text-6xl font-bold mb-6 gradient-text animate-pulse">Join the Beta Waitlist</h2>
+                <p class="text-xl md:text-2xl mb-4 max-w-2xl mx-auto">Get early access and help shape the future of infrastructure modernization.</p>
+                <p class="text-lg mb-12 text-gray-400 max-w-2xl mx-auto">Limited spots available. Join 500+ early adopters transforming legacy systems.</p>
+                
+                <form action="https://formspree.io/f/xjggeewy" method="POST" class="max-w-2xl mx-auto bg-gray-800 bg-opacity-60 backdrop-blur-lg p-10 rounded-3xl shadow-2xl border border-cyan-500 border-opacity-30"> 
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div class="relative">
+                            <input type="text" name="name" placeholder="Full Name" required class="w-full px-6 py-4 rounded-2xl bg-gray-900 border border-gray-700 focus:border-cyan-500 focus:outline-none text-lg transition-all hover:border-gray-600">
+                            <div class="absolute inset-0 rounded-2xl bg-gradient-to-r from-cyan-500 to-pink-500 opacity-0 hover:opacity-10 pointer-events-none transition-opacity"></div>
+                        </div>
+                        <div class="relative">
+                            <input type="email" name="email" placeholder="Work Email" required class="w-full px-6 py-4 rounded-2xl bg-gray-900 border border-gray-700 focus:border-cyan-500 focus:outline-none text-lg transition-all hover:border-gray-600">
+                            <div class="absolute inset-0 rounded-2xl bg-gradient-to-r from-cyan-500 to-pink-500 opacity-0 hover:opacity-10 pointer-events-none transition-opacity"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div class="relative">
+                            <input type="text" name="company" placeholder="Company Name" class="w-full px-6 py-4 rounded-2xl bg-gray-900 border border-gray-700 focus:border-cyan-500 focus:outline-none text-lg transition-all hover:border-gray-600">
+                            <div class="absolute inset-0 rounded-2xl bg-gradient-to-r from-cyan-500 to-pink-500 opacity-0 hover:opacity-10 pointer-events-none transition-opacity"></div>
+                        </div>
+                        <div class="relative">
+                            <select name="sector" required class="w-full px-6 py-4 rounded-2xl bg-gray-900 border border-gray-700 focus:border-cyan-500 focus:outline-none text-lg transition-all hover:border-gray-600 appearance-none cursor-pointer">
+                                <option value="" disabled selected>Select Sector</option>
+                                <option value="finance">Finance & Banking</option>
+                                <option value="healthcare">Healthcare</option>
+                                <option value="energy">Energy</option>
+                                <option value="government">Government</option>
+                                <option value="manufacturing">Manufacturing</option>
+                                <option value="retail">Retail</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="absolute inset-0 rounded-2xl bg-gradient-to-r from-cyan-500 to-pink-500 opacity-0 hover:opacity-10 pointer-events-none transition-opacity"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="relative mb-8">
+                        <textarea name="message" rows="4" placeholder="Tell us about your legacy system challenges (optional)" class="w-full px-6 py-4 rounded-2xl bg-gray-900 border border-gray-700 focus:border-cyan-500 focus:outline-none text-lg transition-all hover:border-gray-600 resize-none"></textarea>
+                        <div class="absolute inset-0 rounded-2xl bg-gradient-to-r from-cyan-500 to-pink-500 opacity-0 hover:opacity-10 pointer-events-none transition-opacity"></div>
+                    </div>
+                    
+                    <button type="submit" class="w-full px-8 py-5 rounded-full text-black font-bold text-xl glow-button relative overflow-hidden group">
+                        <span class="relative z-10">Join Waitlist →</span>
+                        <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity"></div>
+                    </button>
+                    
+                    <p class="text-sm text-gray-400 mt-6">🔒 Your information is secure and will never be shared.</p>
+                </form>
+                
+                <!-- Social Proof -->
+                <div class="mt-16 flex flex-wrap justify-center items-center gap-8 opacity-60">
+                    <div class="text-center">
+                        <p class="text-3xl font-bold gradient-text">500+</p>
+                        <p class="text-sm text-gray-400">Beta Signups</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold gradient-text">95%</p>
+                        <p class="text-sm text-gray-400">Success Rate</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-3xl font-bold gradient-text">10x</p>
+                        <p class="text-sm text-gray-400">Faster Migration</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLI Glimpse Section -->
+        <section class="py-20 px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 gradient-text">A Glimpse of the Sentracore CLI</h2>
+            <p class="text-xl mb-12 max-w-3xl mx-auto">See how simple it is to modernize legacy systems—type a command and watch the magic happen.</p>
+            <div class="max-w-4xl mx-auto">
+                <div class="terminal shadow-2xl">
+                    <pre class="text-left text-sm md:text-base">
+<span class="text-gray-400">$ </span><span class="typing">sentracore ingest --path ./legacy-app --lang cobol --sector finance</span><br>
+<span class="text-green-400">✓ Ingestion complete: Analyzed 1.2M lines</span><br>
+<span class="text-green-400">✓ Vulnerabilities detected: 3 (PCI-related)</span><br><br>
+<span class="text-gray-400">$ </span><span class="typing">sentracore normalize --ai-level high</span><br>
+<span class="text-green-400">✓ AI Normalization: Refactored to Python microservices</span><br><br>
+<span class="text-gray-400">$ </span><span class="typing">sentracore generate-iac --target aws --compliance pci</span><br>
+<span class="text-green-400">✓ Secure IaC generated: main.tf ready</span><br><br>
+<span class="text-gray-400">$ </span><span class="typing">sentracore deploy --env production</span><br>
+<span class="text-green-400">✓ Deployment successful: Live in 47 seconds!</span><br>
+<span class="text-cyan-400">Ongoing optimization active...</span>
+                    </pre>
+                </div>
+            </div>
+            <p class="text-lg mt-10">Simple commands. Powerful results. Ready to try it?</p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-8 text-center text-sm opacity-70">
+            &copy; 2026 Sentracore | Building the future of infrastructure
+        </footer>
+    </div>
+
+    <!-- Particles.js Config -->
+    <script>
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 100, density: { enable: true, value_area: 800 } },
+                color: { value: ['#00ffea', '#ff00c8', '#ffffff'] },
+                shape: { type: 'circle' },
+                opacity: { value: 0.6, random: true },
+                size: { value: 4, random: true },
+                line_linked: { enable: true, distance: 150, color: '#00ffea', opacity: 0.4, width: 1 },
+                move: { enable: true, speed: 3, direction: 'none', random: false, straight: false, out_mode: 'out' }
+            },
+            interactivity: {
+                detect_on: 'canvas',
+                events: { onhover: { enable: true, mode: 'repulse' }, onclick: { enable: true, mode: 'push' }, resize: true },
+                modes: { repulse: { distance: 120, duration: 0.4 }, push: { particles_nb: 4 } }
+            },
+            retina_detect: true
+        });
+    </script>
+</body>
+</html>
